@@ -5,7 +5,7 @@ export const site = {
   region: "Böblingen bei Stuttgart",
   email: "beratung@leibinn-consulting.de",
   phone: "+49 176 34529336",
-  address: "Konrad-Zuse-Straße 98, 71034 Böblingen",
+  address: "Mercedesstraße 5, 71063 Sindelfingen",
   /**
    * Calendly-Event für das 30-Minuten-Erstgespräch (Quelle der Wahrheit für
    * alle Leibinn-Seiten). In Vercel über NEXT_PUBLIC_CALENDLY_URL überschreibbar.
