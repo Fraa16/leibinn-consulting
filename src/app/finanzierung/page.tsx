@@ -9,6 +9,7 @@ import { MiniBanks } from "@/components/home/LeistungenBento";
 import { PageHero } from "@/components/page/PageHero";
 import { BookingSection } from "@/components/page/BookingSection";
 import { FaqBlock } from "@/components/page/FaqBlock";
+import { site } from "@/lib/site";
 import { ZinsRechner } from "@/components/page/ZinsRechner";
 import {
   Compare,
@@ -22,7 +23,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Finanzierung: unabhängiger Vergleich | Leibinn Consulting",
+    absolute: "Baufinanzierung im Bankenvergleich | Leibinn Consulting",
   },
   description:
     "Baufinanzierung und Kapitalanlage-Finanzierung: unabhängiger Bankenvergleich statt Hausbank-Angebot. Koordiniert von Leibinn Consulting. Check kostenlos.",
@@ -83,7 +84,7 @@ export default function FinanzierungPage() {
         eyebrow={<TopicEyebrow slug="finanzierung" />}
         title={
           <>
-            Die Hausbank ist ein Angebot. <em>Nicht der Markt.</em>
+            {"Bau\u00ADfinanzierung"}: Die Hausbank ist ein Angebot. <em>Nicht der Markt.</em>
           </>
         }
         lead="Leibinn Consulting koordiniert Immobilien- und Anschlussfinanzierungen über unabhängige Finanzierungsexperten aus dem Partnernetzwerk: Konditionen mehrerer Banken im Vergleich, ein Ansprechpartner, ein Prozess."
@@ -171,7 +172,7 @@ export default function FinanzierungPage() {
             eyebrow="Der Prozess"
             title={
               <>
-                So läuft <em>die Finanzierung</em> ab.
+                So läuft <em>die Baufinanzierung</em> ab.
               </>
             }
             lead="Ein Check, ein Satz Unterlagen, mehrere Angebote im Vergleich. Sie entscheiden, wir koordinieren bis zur Auszahlung."
@@ -186,10 +187,11 @@ export default function FinanzierungPage() {
         className="!pt-0"
         title={
           <>
-            Häufige Fragen <em>zur Finanzierung.</em>
+            Häufige Fragen <em>zur Baufinanzierung.</em>
           </>
         }
         items={faqItems}
+        asOf={site.contentAsOf}
       />
 
       <BookingSection
@@ -208,7 +210,7 @@ export default function FinanzierungPage() {
       />
 
       <JsonLd data={breadcrumbJsonLd([{ name: "Leistungen", path: "/leistungen" }, { name: "Finanzierung", path: "/finanzierung" }])} />
-      <JsonLd data={howToJsonLd("Finanzierung mit Leibinn Consulting", steps)} />
+      <JsonLd data={howToJsonLd("Baufinanzierung mit Leibinn Consulting", steps)} />
     </PageShell>
   );
 }

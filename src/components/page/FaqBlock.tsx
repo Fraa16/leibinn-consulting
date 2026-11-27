@@ -11,6 +11,7 @@ export function FaqBlock({
   title,
   lead = "Die wichtigsten Antworten vorab. Alles Weitere klären wir gern persönlich.",
   items,
+  asOf,
   className = "",
 }: {
   id?: string;
@@ -18,6 +19,8 @@ export function FaqBlock({
   title: React.ReactNode;
   lead?: string;
   items: FaqEntry[];
+  /** Stand der Angaben, z. B. bei Steuer- und Zinsinhalten. */
+  asOf?: string;
   className?: string;
 }) {
   return (
@@ -56,6 +59,11 @@ export function FaqBlock({
         </Reveal>
         <Reveal delay={100} className="min-w-0">
           <FaqList items={items} />
+          {asOf && (
+            <p className="mt-6 text-[13px] text-body">
+              Stand der Steuer- und Zinsangaben auf dieser Seite: {asOf}.
+            </p>
+          )}
         </Reveal>
       </div>
     </section>

@@ -18,11 +18,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "Betriebliche Altersvorsorge & Krankenversicherung (bAV/bKV) | Leibinn Consulting",
+    absolute: "bAV & bKV für Arbeitgeber: Beratung | Leibinn Consulting",
   },
   description:
-    "Mit betrieblicher Altersvorsorge und Krankenversicherung Fachkräfte gewinnen und binden: steuerlich optimiert, verwaltungsarm und spürbar wirksam. Konzept und Umsetzung von Leibinn Consulting.",
+    "bAV und bKV als Benefit, der Fachkräfte gewinnt und bindet: steuerlich optimiert, verwaltungsarm. Konzept und Umsetzung von Leibinn Consulting.",
   alternates: { canonical: "/bav-bkv" },
 };
 
@@ -116,7 +115,7 @@ export default function BavBkvPage() {
         eyebrow={<TopicEyebrow slug="bav-bkv" />}
         title={
           <>
-            Vom Fachkräftemangel <em>zum begehrten Arbeitgeber.</em>
+            bAV und bKV: Vom {"Fachkräfte\u00ADmangel"} <em>zum begehrten Arbeitgeber.</em>
           </>
         }
         lead="Gewinnen und binden Sie qualifizierte Mitarbeitende mit betrieblicher Altersvorsorge und Krankenversicherung: steuerlich optimiert, verwaltungsarm und spürbar wirksam, ohne massive Gehaltserhöhungen."
@@ -208,7 +207,7 @@ export default function BavBkvPage() {
               {
                 tag: "bAV",
                 title: "Betriebliche Altersvorsorge",
-                text: "Baut über den Arbeitgeber eine zusätzliche Rente auf. Die Beiträge sind steuerlich und bei den Sozialabgaben begünstigt.",
+                text: "Baut über den Arbeitgeber eine zusätzliche Rente auf. Die Beiträge sind steuerlich und bei den Sozialabgaben begünstigt. Finanziert wird sie meist per Entgeltumwandlung aus dem Bruttogehalt, ergänzt um den Arbeitgeberzuschuss.",
                 dark: true,
               },
               {

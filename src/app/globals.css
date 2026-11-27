@@ -169,6 +169,7 @@ p {
   /* ---------- Typografie ---------- */
   .eyebrow {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 12px;
     font-family: var(--font-mono);
@@ -276,6 +277,23 @@ p {
     height: 58px;
     padding-inline: 28px;
     font-size: 16px;
+  }
+  /* Sehr schmale Telefone (unter 360 px): lange Button-Texte dürfen
+     umbrechen, statt die Spalte über den Bildschirmrand zu drücken. */
+  @media (max-width: 359.98px) {
+    .btn {
+      max-width: 100%;
+      height: auto;
+      min-height: 52px;
+      padding-block: 12px;
+      line-height: 1.25;
+      white-space: normal;
+      text-align: center;
+    }
+    .btn-lg {
+      min-height: 58px;
+      padding-inline: 22px;
+    }
   }
   .btn-copper {
     background: var(--color-copper);

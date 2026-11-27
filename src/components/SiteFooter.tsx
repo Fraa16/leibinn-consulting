@@ -91,6 +91,7 @@ export function SiteFooter() {
                     {site.phone}
                   </a>
                 </li>
+                <li className="text-body">{site.hoursText}</li>
                 <li className="text-body">{site.region}</li>
               </ul>
             </div>

@@ -21,7 +21,7 @@ import {
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Off-Market-Immobilien kaufen | Leibinn Consulting" },
+  title: { absolute: "Off-Market-Immobilien als Kapitalanlage | Leibinn Consulting" },
   description:
     "Off-Market-Immobilien als Kapitalanlage: Zugang zu Objekten, die nie inseriert werden. Eingetragener Immobilienmakler, deutschlandweit. Ersteinschätzung kostenlos.",
   alternates: { canonical: "/immobilien" },

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     absolute: "Investments, Immobilien & Holding Böblingen | Leibinn Consulting",
   },
   description:
-    "Vermögensaufbau mit Investments, Off-Market-Immobilien und Holding-Strukturen. Leibinn Consulting berät Unternehmer und Privatpersonen bei Stuttgart. Erstgespräch kostenlos.",
+    "Vermögensaufbau mit Investments, Off-Market-Immobilien und Holding-Strukturen. Für Unternehmer und Privatpersonen bei Stuttgart. Erstgespräch kostenlos.",
   alternates: { canonical: "/" },
 };
 
@@ -258,7 +258,7 @@ function Hero() {
         <div className="grid flex-1 items-center gap-12 min-[1000px]:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]">
           <div className="flex flex-col items-start">
             <Reveal onLoad>
-              <p className="eyebrow">Investment Consulting · Böblingen bei Stuttgart</p>
+              <p className="eyebrow">Finanz- und Immobilienberatung · Böblingen bei Stuttgart</p>
             </Reveal>
             <Reveal onLoad delay={80}>
               <h1 className="display-1 mt-8 max-w-[11.5em]">
@@ -683,7 +683,7 @@ function Ueber() {
             <p className="lead mt-6 max-w-[36rem]">
               Leibinn Consulting wird von Cedrik Leibinn geführt: eingetragener
               Immobilienmakler und zugelassener Versicherungsmakler mit Sitz in
-              Böblingen bei Stuttgart. Mehr als 150 Mandanten setzen auf diese
+              Sindelfingen bei Stuttgart. Mehr als 150 Mandanten setzen auf diese
               Betreuung.
             </p>
           </Reveal>

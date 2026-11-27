@@ -9,6 +9,7 @@ import { MiniStructure } from "@/components/home/LeistungenBento";
 import { PageHero } from "@/components/page/PageHero";
 import { BookingSection } from "@/components/page/BookingSection";
 import { FaqBlock } from "@/components/page/FaqBlock";
+import { site } from "@/lib/site";
 import {
   PageShell,
   ProcessSteps,
@@ -280,6 +281,7 @@ export default function HoldingPage() {
           </>
         }
         items={faqItems}
+        asOf={site.contentAsOf}
       />
 
       <BookingSection

@@ -83,7 +83,7 @@ const faqItems: FaqEntry[] = [
   },
   {
     q: "Wo ist Leibinn Consulting tätig?",
-    a: "Der Sitz ist Böblingen bei Stuttgart. Beratung findet vor Ort in der Region Stuttgart oder online statt, dadurch ist die Zusammenarbeit deutschlandweit möglich. Bei Off-Market-Immobilien entscheidet das Suchprofil, welche Regionen infrage kommen, nicht der Firmensitz.",
+    a: "Der Sitz ist Sindelfingen bei Stuttgart. Beratung findet vor Ort in der Region Stuttgart oder online statt, dadurch ist die Zusammenarbeit deutschlandweit möglich. Bei Off-Market-Immobilien entscheidet das Suchprofil, welche Regionen infrage kommen, nicht der Firmensitz.",
   },
   {
     q: "Arbeitet Cedrik Leibinn allein?",

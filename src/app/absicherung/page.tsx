@@ -19,7 +19,7 @@ import {
 } from "@/components/page/Blocks";
 
 export const metadata: Metadata = {
-  title: { absolute: "Absicherung: Vermögen schützen | Leibinn Consulting" },
+  title: { absolute: "Versicherungsmakler Böblingen | Leibinn Consulting" },
   description:
     "Einkommen, Immobilien und Betrieb absichern: Versicherungsmakler mit freier Marktauswahl. Kostenloser Vertragscheck, Region Stuttgart.",
   alternates: { canonical: "/absicherung" },
@@ -87,7 +87,7 @@ export default function AbsicherungPage() {
         eyebrow={<TopicEyebrow slug="absicherung" />}
         title={
           <>
-            Was Sie aufbauen, <em>muss geschützt sein.</em>
+            Ihr {"Versicherungs\u00ADmakler"}: Was Sie aufbauen, <em>muss geschützt sein.</em>
           </>
         }
         lead="Vermögensaufbau ohne Absicherung ist ein Plan mit offener Flanke: Ein Berufsunfähigkeitsfall, ein Haftungsschaden oder ein Schaden am Anlageobjekt kann Jahre an Aufbau zunichtemachen. Leibinn Consulting schließt diese Lücken als zugelassener Versicherungsmakler, mit freier Auswahl aus dem Markt."

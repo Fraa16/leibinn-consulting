@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
 import { ConsentManager } from "@/components/ConsentManager";
-import { postalAddressJsonLd, site } from "@/lib/site";
+import { openingHoursJsonLd, postalAddressJsonLd, site } from "@/lib/site";
 
 // next/font lädt die Schriften beim Build und liefert sie selbst aus:
 // keine Anfrage an Google-Server im Browser (DSGVO).
@@ -65,9 +65,10 @@ const organizationJsonLd = {
   email: site.email,
   telephone: site.phone,
   address: postalAddressJsonLd,
+  openingHoursSpecification: openingHoursJsonLd,
   founder: { "@type": "Person", name: site.owner },
   description:
-    "Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Böblingen bei Stuttgart.",
+    "Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Sindelfingen bei Stuttgart.",
 };
 
 export default function RootLayout({

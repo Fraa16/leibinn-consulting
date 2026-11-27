@@ -126,7 +126,7 @@ export default function InvestmentsPage() {
         eyebrow={<TopicEyebrow slug="investments" />}
         title={
           <>
-            Vermögensaufbau: <em>Strategie schlägt Bauchgefühl.</em>
+            {"Vermögens\u00ADaufbau"}: <em>Strategie schlägt Bauchgefühl.</em>
           </>
         }
         lead="Leibinn Consulting entwickelt Investmentstrategien für Privatpersonen und Unternehmer: breite Streuung, klare Risikoverteilung, transparente Kosten. Die Strategie kommt von uns, die Anlageberatung führen lizenzierte Partner durch, und Sie behalten einen Ansprechpartner für das Gesamtbild."

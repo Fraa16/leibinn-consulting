@@ -10,7 +10,7 @@ import { BookingCard } from "@/components/home/BookingCard";
 import { PageHero } from "@/components/page/PageHero";
 import { FaqBlock } from "@/components/page/FaqBlock";
 import { PageShell } from "@/components/page/Blocks";
-import { IconCalendar, IconMail, IconPhone, IconPin } from "@/components/icons";
+import { IconCalendar, IconClock, IconMail, IconPhone, IconPin } from "@/components/icons";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -58,6 +58,13 @@ function ContactWays() {
       <p className={`${row} hover:border-white/10 hover:bg-white/4`}>
         <IconPin className="h-5 w-5 shrink-0 text-acc-light" />
         {site.address}
+      </p>
+      <p className={`${row} hover:border-white/10 hover:bg-white/4`}>
+        <IconClock className="h-5 w-5 shrink-0 text-acc-light" />
+        <span>
+          <span className="sr-only">Öffnungszeiten: </span>
+          {site.hoursText}
+        </span>
       </p>
     </div>
   );

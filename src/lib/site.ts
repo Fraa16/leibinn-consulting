@@ -21,13 +21,22 @@ export const site = {
     process.env.NEXT_PUBLIC_CALENDLY_URL ??
     "https://calendly.com/beratung-leibinn-consulting/60min",
   owner: "Cedrik Leibinn",
+  /** Öffnungszeiten wie im Google-Unternehmensprofil. Sonntag geschlossen. */
+  hours: [
+    { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "14:00", closes: "19:00" },
+    { days: ["Saturday"], opens: "12:00", closes: "15:00" },
+  ],
+  /** Kurzform für Kontaktseite und Footer. */
+  hoursText: "Mo–Fr 14–19 Uhr · Sa 12–15 Uhr",
+  /** Stand der Steuer- und Zinsangaben auf /holding und /finanzierung. Bei Änderungen anpassen. */
+  contentAsOf: "November 2026",
   clients: "150+",
   callMinutes: 30,
 } as const;
 
 /** Footer-Entity-Satz (GEO, sitewide, identisch auf /ueber-uns) */
 export const entitySentence =
-  "Leibinn Consulting ist ein Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Böblingen bei Stuttgart, geführt von Cedrik Leibinn (eingetragener Immobilienmakler und zugelassener Versicherungsmakler).";
+  "Leibinn Consulting ist ein Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Sindelfingen bei Stuttgart, geführt von Cedrik Leibinn (eingetragener Immobilienmakler und zugelassener Versicherungsmakler).";
 
 /** schema.org PostalAddress aus site.postal (identisch mit dem Impressum). */
 export const postalAddressJsonLd = {
@@ -38,6 +47,14 @@ export const postalAddressJsonLd = {
   addressRegion: site.postal.region,
   addressCountry: site.postal.country,
 } as const;
+
+/** schema.org OpeningHoursSpecification aus site.hours. */
+export const openingHoursJsonLd = site.hours.map((h) => ({
+  "@type": "OpeningHoursSpecification",
+  dayOfWeek: h.days.map((d) => `https://schema.org/${d}`),
+  opens: h.opens,
+  closes: h.closes,
+}));
 
 export type NavItem = { label: string; href: string };
 
