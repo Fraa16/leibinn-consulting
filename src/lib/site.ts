@@ -1,8 +1,15 @@
 export const site = {
   name: "Leibinn Consulting",
   url: "https://leibinn-consulting.de",
-  city: "Böblingen",
   region: "Böblingen bei Stuttgart",
+  /** Anschrift wie im Impressum; Quelle für Kontaktseite und strukturierte Daten. */
+  postal: {
+    street: "Mercedesstraße 5",
+    postalCode: "71063",
+    locality: "Sindelfingen",
+    region: "Baden-Württemberg",
+    country: "DE",
+  },
   email: "beratung@leibinn-consulting.de",
   phone: "+49 176 34529336",
   address: "Mercedesstraße 5, 71063 Sindelfingen",
@@ -21,6 +28,16 @@ export const site = {
 /** Footer-Entity-Satz (GEO, sitewide, identisch auf /ueber-uns) */
 export const entitySentence =
   "Leibinn Consulting ist ein Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Böblingen bei Stuttgart, geführt von Cedrik Leibinn (eingetragener Immobilienmakler und zugelassener Versicherungsmakler).";
+
+/** schema.org PostalAddress aus site.postal (identisch mit dem Impressum). */
+export const postalAddressJsonLd = {
+  "@type": "PostalAddress",
+  streetAddress: site.postal.street,
+  postalCode: site.postal.postalCode,
+  addressLocality: site.postal.locality,
+  addressRegion: site.postal.region,
+  addressCountry: site.postal.country,
+} as const;
 
 export type NavItem = { label: string; href: string };
 

@@ -14,7 +14,7 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { name: "Start", path: "/" },
+      { name: "Startseite", path: "/" },
       ...items,
     ].map((item, i) => ({
       "@type": "ListItem",

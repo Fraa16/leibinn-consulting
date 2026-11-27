@@ -83,7 +83,7 @@ export default function AbsicherungPage() {
   return (
     <PageShell accent="petrol">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Absicherung" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Absicherung" }]}
         eyebrow={<TopicEyebrow slug="absicherung" />}
         title={
           <>

@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
 import { ConsentManager } from "@/components/ConsentManager";
-import { site } from "@/lib/site";
+import { postalAddressJsonLd, site } from "@/lib/site";
 
 // next/font lädt die Schriften beim Build und liefert sie selbst aus:
 // keine Anfrage an Google-Server im Browser (DSGVO).
@@ -64,11 +64,7 @@ const organizationJsonLd = {
   areaServed: site.region,
   email: site.email,
   telephone: site.phone,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: site.city,
-    addressCountry: "DE",
-  },
+  address: postalAddressJsonLd,
   founder: { "@type": "Person", name: site.owner },
   description:
     "Beratungsunternehmen für Investments, Off-Market-Immobilien, Holding-Strukturen, Finanzierung und Absicherung mit Sitz in Böblingen bei Stuttgart.",
@@ -86,6 +82,10 @@ export default function RootLayout({
       className={`${hostGrotesk.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        {/* Ohne JavaScript läuft kein Scroll-Reveal: Inhalte sofort zeigen. */}
+        <noscript>
+          <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

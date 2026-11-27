@@ -68,7 +68,7 @@ export default function KontaktPage() {
     <PageShell>
       <PageHero
         id="termin"
-        crumbs={[{ label: "Start", href: "/" }, { label: "Kontakt" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Kontakt" }]}
         eyebrow="Kontakt & Erstgespräch"
         title={
           <>

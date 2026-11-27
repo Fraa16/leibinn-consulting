@@ -18,7 +18,7 @@ export function LegalPage({
   return (
     <PageShell>
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: title }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: title }]}
         eyebrow="Rechtliches"
         title={title}
         lead={lead}

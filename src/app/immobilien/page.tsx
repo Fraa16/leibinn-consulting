@@ -98,7 +98,7 @@ export default function ImmobilienPage() {
   return (
     <PageShell accent="copper">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Off-Market-Immobilien" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Off-Market-Immobilien" }]}
         eyebrow={<TopicEyebrow slug="immobilien" />}
         title={
           <>

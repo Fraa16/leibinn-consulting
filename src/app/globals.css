@@ -29,7 +29,7 @@
   --color-mute: #8c919a;
   --color-on-dark: #e2e7ee;
   --color-on-dark-body: #a7b2c1;
-  --color-on-dark-subtle: #7f8a99;
+  --color-on-dark-subtle: #8d98a7;
 
   /* Akzente */
   --color-copper: #b8875a;
@@ -401,6 +401,11 @@ p {
   .reveal.is-visible {
     opacity: 1;
     transform: none;
+  }
+  /* Erster Bildschirm: Einblenden per CSS beim Laden, ohne auf JS zu warten */
+  .reveal-load {
+    animation: fade 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: var(--reveal-delay, 0ms);
   }
 }
 

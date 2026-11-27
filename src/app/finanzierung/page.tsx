@@ -79,7 +79,7 @@ export default function FinanzierungPage() {
   return (
     <PageShell accent="copper">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Finanzierung" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Finanzierung" }]}
         eyebrow={<TopicEyebrow slug="finanzierung" />}
         title={
           <>

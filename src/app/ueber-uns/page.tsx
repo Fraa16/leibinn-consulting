@@ -12,7 +12,7 @@ import { BookingSection } from "@/components/page/BookingSection";
 import { FaqBlock } from "@/components/page/FaqBlock";
 import { PageShell } from "@/components/page/Blocks";
 import { IconArrowRight, IconShieldCheck } from "@/components/icons";
-import { entitySentence, site } from "@/lib/site";
+import { entitySentence, postalAddressJsonLd, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -97,7 +97,7 @@ const personJsonLd = {
   name: "Cedrik Leibinn",
   jobTitle: "Gründer und Inhaber",
   worksFor: { "@type": "Organization", name: site.name, url: site.url },
-  address: { "@type": "PostalAddress", addressLocality: site.city },
+  address: postalAddressJsonLd,
   image: `${site.url}/images/cedrik-portrait.webp`,
 };
 
@@ -121,7 +121,7 @@ export default function UeberUnsPage() {
   return (
     <PageShell>
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Über uns" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Über uns" }]}
         eyebrow="Über uns"
         title={
           <>

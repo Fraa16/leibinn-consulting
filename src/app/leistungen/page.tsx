@@ -114,7 +114,7 @@ export default function LeistungenPage() {
   return (
     <PageShell>
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen" }]}
         eyebrow="Leistungen"
         title={
           <>

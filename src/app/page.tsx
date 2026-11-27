@@ -20,7 +20,7 @@ import {
   IconCheck,
   IconShieldCheck,
 } from "@/components/icons";
-import { site, topicBySlug, topics, worlds, type TopicSlug } from "@/lib/site";
+import { postalAddressJsonLd, site, topicBySlug, topics, worlds, type TopicSlug } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -183,7 +183,7 @@ const personJsonLd = {
   name: "Cedrik Leibinn",
   jobTitle: "Gründer und Inhaber",
   worksFor: { "@type": "Organization", name: site.name },
-  address: { "@type": "PostalAddress", addressLocality: site.city },
+  address: postalAddressJsonLd,
   image: `${site.url}/images/cedrik-standing.webp`,
 };
 
@@ -257,15 +257,15 @@ function Hero() {
       <div className="lc-wrap relative flex flex-1 flex-col pt-[calc(var(--header-h)+clamp(32px,4.5vw,64px))]">
         <div className="grid flex-1 items-center gap-12 min-[1000px]:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]">
           <div className="flex flex-col items-start">
-            <Reveal>
+            <Reveal onLoad>
               <p className="eyebrow">Investment Consulting · Böblingen bei Stuttgart</p>
             </Reveal>
-            <Reveal delay={80}>
+            <Reveal onLoad delay={80}>
               <h1 className="display-1 mt-8 max-w-[11.5em]">
                 Vermögen strategisch aufbauen. <em>Gezielt absichern.</em>
               </h1>
             </Reveal>
-            <Reveal delay={160}>
+            <Reveal onLoad delay={160}>
               <p className="lead mt-8 max-w-[34em]">
                 Investments, Off-Market-Immobilien, Holding-Strukturen,
                 Finanzierung, betriebliche Vorsorge und Absicherung. Für
@@ -273,7 +273,7 @@ function Hero() {
                 festen Ansprechpartner.
               </p>
             </Reveal>
-            <Reveal delay={240}>
+            <Reveal onLoad delay={240}>
               <div className="mt-10 flex flex-wrap items-center gap-3">
                 <a href="#termin" className="btn btn-lg btn-copper">
                   <IconCalendar className="h-[18px] w-[18px]" />
@@ -284,7 +284,7 @@ function Hero() {
                 </a>
               </div>
             </Reveal>
-            <Reveal delay={320}>
+            <Reveal onLoad delay={320}>
               <div className="mt-11 flex flex-wrap items-center gap-x-7 gap-y-5">
                 <div className="flex items-center gap-3.5">
                   <div className="flex">

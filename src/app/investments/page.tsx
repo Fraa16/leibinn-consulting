@@ -122,7 +122,7 @@ export default function InvestmentsPage() {
   return (
     <PageShell accent="petrol">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Investments" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Investments" }]}
         eyebrow={<TopicEyebrow slug="investments" />}
         title={
           <>

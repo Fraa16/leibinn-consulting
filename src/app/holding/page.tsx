@@ -142,7 +142,7 @@ export default function HoldingPage() {
   return (
     <PageShell accent="indigo">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Holding-Strukturen" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "Holding-Strukturen" }]}
         eyebrow={<TopicEyebrow slug="holding" />}
         title={
           <>

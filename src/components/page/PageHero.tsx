@@ -53,7 +53,7 @@ export function PageHero({
         className="-bottom-[10%] -left-[12%] w-[min(980px,85vw)]"
       />
       <div className="lc-wrap relative pt-[calc(var(--header-h)+clamp(28px,4vw,56px))] pb-[clamp(40px,5vw,72px)]">
-        <Reveal>
+        <Reveal onLoad>
           <nav aria-label="Brotkrumen">
             <ol className="mono flex flex-wrap items-center gap-2 text-on-dark-subtle">
               {crumbs.map((c, i) => (
@@ -80,18 +80,18 @@ export function PageHero({
           }`}
         >
           <div className="flex flex-col items-start">
-            <Reveal>
+            <Reveal onLoad>
               <div className="eyebrow">{eyebrow}</div>
             </Reveal>
-            <Reveal delay={80}>
+            <Reveal onLoad delay={80}>
               <h1 className="display-hero mt-7">{title}</h1>
             </Reveal>
-            <Reveal delay={160}>
+            <Reveal onLoad delay={160}>
               <p className="lead mt-7 max-w-[36em]">{lead}</p>
             </Reveal>
-            {extra && <Reveal delay={240} className="w-full">{extra}</Reveal>}
+            {extra && <Reveal onLoad delay={240} className="w-full">{extra}</Reveal>}
             {(primary || secondary) && (
-              <Reveal delay={240}>
+              <Reveal onLoad delay={240}>
                 <div className="mt-9 flex flex-wrap items-center gap-3">
                   {primary && (
                     <a href={primary.href} className="btn btn-lg btn-copper">
@@ -113,9 +113,9 @@ export function PageHero({
           </div>
 
           {aside ? (
-            <Reveal delay={200}>{aside}</Reveal>
+            <Reveal onLoad delay={200}>{aside}</Reveal>
           ) : image ? (
-            <Reveal delay={200} className="relative pb-10 min-[1000px]:pb-0 min-[1000px]:pl-10">
+            <Reveal onLoad delay={200} className="relative pb-10 min-[1000px]:pb-0 min-[1000px]:pl-10">
               <div className="relative aspect-[4/3] overflow-hidden rounded-[28px] bg-navy-850 min-[1000px]:aspect-[4/5] min-[1000px]:max-h-[620px]">
                 <Image
                   src={image.src}

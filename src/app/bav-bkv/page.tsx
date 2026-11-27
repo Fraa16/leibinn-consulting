@@ -112,7 +112,7 @@ export default function BavBkvPage() {
   return (
     <PageShell accent="indigo">
       <PageHero
-        crumbs={[{ label: "Start", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "bAV / bKV" }]}
+        crumbs={[{ label: "Startseite", href: "/" }, { label: "Leistungen", href: "/leistungen" }, { label: "bAV / bKV" }]}
         eyebrow={<TopicEyebrow slug="bav-bkv" />}
         title={
           <>
