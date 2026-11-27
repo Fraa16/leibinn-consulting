@@ -16,7 +16,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "Kontakt & Erstgespräch | Leibinn Consulting" },
   description:
-    "Kostenloses Erstgespräch buchen: 60 Minuten per Video oder Telefon, mit ehrlicher erster Einschätzung. Antwort innerhalb von 24 Stunden.",
+    "Kostenloses Erstgespräch buchen: 30 Minuten per Video oder Telefon, mit ehrlicher erster Einschätzung. Antwort innerhalb von 24 Stunden.",
   alternates: { canonical: "/kontakt" },
 };
 
@@ -31,7 +31,7 @@ const faqItems: FaqEntry[] = [
   },
   {
     q: "Was passiert nach der Buchung?",
-    a: "Sie erhalten eine Bestätigung mit allen Details. Das Gespräch dauert 60 Minuten, per Video oder Telefon. Passt es, folgt ein ausführlicher Analysetermin, online oder vor Ort in Böblingen. Unterlagen brauchen Sie keine, Zahlen aus dem Kopf reichen für den Anfang.",
+    a: "Sie erhalten eine Bestätigung mit allen Details. Das Gespräch dauert 30 Minuten, per Video oder Telefon. Passt es, folgt ein ausführlicher Analysetermin, online oder vor Ort in Böblingen. Unterlagen brauchen Sie keine, Zahlen aus dem Kopf reichen für den Anfang.",
   },
 ];
 
@@ -72,14 +72,14 @@ export default function KontaktPage() {
         eyebrow="Kontakt & Erstgespräch"
         title={
           <>
-            60 Minuten. <em>Eine ehrliche Einschätzung.</em>
+            30 Minuten. <em>Eine ehrliche Einschätzung.</em>
           </>
         }
         lead="Das Erstgespräch ist kostenlos und unverbindlich: Ihre Situation, Ihre Ziele, eine erste Einschätzung, wo der größte Hebel liegt. Sie gehen mit einem Ergebnis raus, auch wenn Sie sich gegen eine Zusammenarbeit entscheiden."
         extra={<ContactWays />}
         aside={<BookingCard showAlternatives={false} />}
         facts={[
-          { value: "60 Min", label: "Per Video oder Telefon" },
+          { value: "30 Min", label: "Per Video oder Telefon" },
           { value: "24 h", label: "Antwort auf Anfragen" },
           { value: "0 €", label: "Kostenlos und unverbindlich" },
         ]}

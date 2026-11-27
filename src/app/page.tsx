@@ -157,7 +157,7 @@ const faqItems: FaqEntry[] = [
   },
   {
     q: "Wie läuft das kostenlose Erstgespräch ab?",
-    a: "Das Erstgespräch dauert 60 Minuten und findet per Video oder Telefon statt. Sie schildern kurz Ihre Situation und Ihre Ziele, wir geben eine ehrliche erste Einschätzung, wo der größte Hebel liegt. Passt es, vereinbaren wir einen ausführlichen Analysetermin, online oder vor Ort in Böblingen. Kosten oder Verpflichtungen entstehen nicht.",
+    a: "Das Erstgespräch dauert 30 Minuten und findet per Video oder Telefon statt. Sie schildern kurz Ihre Situation und Ihre Ziele, wir geben eine ehrliche erste Einschätzung, wo der größte Hebel liegt. Passt es, vereinbaren wir einen ausführlichen Analysetermin, online oder vor Ort in Böblingen. Kosten oder Verpflichtungen entstehen nicht.",
   },
   {
     q: "Für wen ist Leibinn Consulting geeignet?",
@@ -683,7 +683,7 @@ function Ueber() {
             <p className="lead mt-6 max-w-[36rem]">
               Leibinn Consulting wird von Cedrik Leibinn geführt: eingetragener
               Immobilienmakler und zugelassener Versicherungsmakler mit Sitz in
-              Böblingen bei Stuttgart. Mehr als 55 Mandanten setzen auf diese
+              Böblingen bei Stuttgart. Mehr als 150 Mandanten setzen auf diese
               Betreuung.
             </p>
           </Reveal>
@@ -741,7 +741,7 @@ function Stimmen() {
               Was Mandanten über die <em>Zusammenarbeit sagen.</em>
             </>
           }
-          lead="Drei von mehr als 55 Mandanten, in ihren eigenen Worten."
+          lead="Drei von mehr als 150 Mandanten, in ihren eigenen Worten."
         />
         <Reveal delay={120} className="mt-[clamp(48px,6vw,72px)] border-t border-white/10 pt-10">
           <TestimonialSlider items={quotes} />

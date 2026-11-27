@@ -52,7 +52,7 @@ Next.js wird automatisch erkannt. Umgebungsvariablen im Vercel-Dashboard:
 
 | Variable | Zweck |
 | --- | --- |
-| `NEXT_PUBLIC_CALENDLY_URL` | Calendly-Event für das 60-Minuten-Erstgespräch (Fallback in `src/lib/site.ts`, gleicher Link auf allen Leibinn-Seiten) |
+| `NEXT_PUBLIC_CALENDLY_URL` | Calendly-Event für das 30-Minuten-Erstgespräch (Fallback in `src/lib/site.ts`, gleicher Link auf allen Leibinn-Seiten) |
 | `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` | Kontaktformular über [Resend](https://resend.com); ohne Key verweist das Formular auf E-Mail/Telefon |
 | `NEXT_PUBLIC_LEADS_API_URL` | Zentraler Lead-Service ([Fraa16/leibinn-leads](https://github.com/Fraa16/leibinn-leads)): gemeinsame Datenbank aller Leibinn-Seiten + E-Mail. Gesetzt, geht das Kontaktformular dorthin; sonst bleibt `/api/contact` (Resend) aktiv |
 | `NEXT_PUBLIC_META_PIXEL_ID`, `NEXT_PUBLIC_LINKEDIN_PARTNER_ID`, `NEXT_PUBLIC_LINKEDIN_CONVERSION_LEAD`, `NEXT_PUBLIC_LINKEDIN_CONVERSION_BOOKING` | Anzeigen-Tracking, lädt erst nach Einwilligung im Cookie-Banner (`src/lib/consent.ts`, auf allen Leibinn-Seiten gleich). Ohne IDs wird nichts geladen |
@@ -74,7 +74,7 @@ Fotos (Shooting Cedrik Leibinn) und Skyline-Motive liegen optimiert als WebP in 
 
 ## Vor Go-live prüfen
 
-1. **Calendly:** Das 60-Minuten-Event (`https://calendly.com/beratung-leibinn-consulting/60min`) ist die Quelle der Wahrheit für alle Leibinn-Seiten; Texte nennen 60 Minuten.
+1. **Calendly:** Das 30-Minuten-Event (`https://calendly.com/beratung-leibinn-consulting/60min`) ist die Quelle der Wahrheit für alle Leibinn-Seiten; Texte nennen 30 Minuten.
 2. **Datenschutz:** `/datenschutz` zeigt die gemeinsame Datenschutzerklärung aller Leibinn-Seiten (`src/lib/privacy.ts`, überall dieselbe Datei; Änderungen in einem Repo machen und in die anderen kopieren). Abschnitte zu Google Analytics 4 und Google Ads erscheinen erst, wenn deren IDs gesetzt sind. Vor dem Start der Anzeigen juristisch prüfen lassen.
 3. **Partner-Leiste** auf der Startseite („Ausgezeichnet und vernetzt“) bestätigen.
 4. **Schufa-Aussage** auf `/finanzierung` prüfen, ob zusagbar.

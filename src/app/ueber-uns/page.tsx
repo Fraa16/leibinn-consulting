@@ -75,7 +75,7 @@ const quotes: Quote[] = [
 const faqItems: FaqEntry[] = [
   {
     q: "Wer ist Cedrik Leibinn?",
-    a: "Cedrik Leibinn ist Gründer und Inhaber von Leibinn Consulting in Böblingen bei Stuttgart. Er ist eingetragener Immobilienmakler und zugelassener Versicherungsmakler und betreut mehr als 55 Mandanten zu Investments, Immobilien und Holding-Strukturen.",
+    a: "Cedrik Leibinn ist Gründer und Inhaber von Leibinn Consulting in Böblingen bei Stuttgart. Er ist eingetragener Immobilienmakler und zugelassener Versicherungsmakler und betreut mehr als 150 Mandanten zu Investments, Immobilien und Holding-Strukturen.",
   },
   {
     q: "Ist Leibinn Consulting unabhängig?",
@@ -206,7 +206,7 @@ export default function UeberUnsPage() {
                   von Produktkategorien.
                 </p>
                 <p>
-                  Heute betreue ich mehr als 55 Mandanten, vom angestellten
+                  Heute betreue ich mehr als 150 Mandanten, vom angestellten
                   Akademiker bis zum Unternehmer mit Holding-Struktur. Der
                   gemeinsame Nenner: Sie wollen einen Ansprechpartner, der ihre
                   Entscheidungen zusammendenkt, statt sie in Produktschubladen zu
@@ -315,7 +315,7 @@ export default function UeberUnsPage() {
                 Was Mandanten über die <em>Zusammenarbeit sagen.</em>
               </>
             }
-            lead="Drei von mehr als 55 Mandanten, in ihren eigenen Worten."
+            lead="Drei von mehr als 150 Mandanten, in ihren eigenen Worten."
           />
           <Reveal delay={120} className="mt-[clamp(48px,6vw,72px)] border-t border-white/10 pt-10">
             <TestimonialSlider items={quotes} />
@@ -338,7 +338,7 @@ export default function UeberUnsPage() {
             Lernen Sie den Menschen kennen, <em>nicht nur die Website.</em>
           </>
         }
-        lead="Das Erstgespräch dauert 60 Minuten, kostet nichts und findet per Video oder Telefon statt. Danach wissen Sie, ob die Zusammenarbeit passt. Wir übrigens auch."
+        lead="Das Erstgespräch dauert 30 Minuten, kostet nichts und findet per Video oder Telefon statt. Danach wissen Sie, ob die Zusammenarbeit passt. Wir übrigens auch."
       />
 
       <JsonLd data={breadcrumbJsonLd([{ name: "Über uns", path: "/ueber-uns" }])} />
